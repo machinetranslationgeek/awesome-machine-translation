@@ -4,7 +4,7 @@ Translations • [繁體中文 (machine-translated)](README-zh-tw.md)
 A list of machine translation websites where you can input text to translate into one language (some with available Android apps). Most of these are neural machine translation apps and websites. Any more to recommend would belong in the Issues tab.
 
 ## Indian languages 🇮🇳
-* [Anuvaad Bhashini](https://anuvaad.bhashini.gov.in/text-to-text-translation) - Indian government machine translation project & translator under MeitY - contains 22 scheduled languages + additional few - [Android app](https://play.google.com/store/apps/details?id=com.dibd.bhashini)
+* [Anuvaad Bhashini](https://anuvaad.bhashini.gov.in/text-to-text-translation) - Indian government machine translation project & translator under MeitY - contains 22 scheduled languages + additional few | [Android app](https://play.google.com/store/apps/details?id=com.dibd.bhashini)
 * [Bharati Rajbhasha](https://bharati.rajbhasha.gov.in/) - Indian government project under Department of Official Languages - translation to and from 15 Indian languages and English
 
 ## Miscellaneous
