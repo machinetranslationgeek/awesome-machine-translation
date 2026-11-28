@@ -1,3 +1,5 @@
+Translations • [繁體中文 (machine-translated)](README-zh-tw.md)
+
 # awesome-machine-translation
 A list of machine translation websites where you can input text to translate into one language (some with available Android apps). Most of these are neural machine translation apps and websites. Any more to recommend would belong in the Issues tab.
 
