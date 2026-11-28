@@ -2,7 +2,7 @@
 一份機器翻譯網站清單，您可以在其中輸入文字並翻譯成另一種語言（部分網站提供 Android 應用程式）。其中大部分是神經機器翻譯應用程式和網站。若有其他推薦的網站，請在「問題」分頁中提出。
 
 ## 印度語言 🇮🇳
-* [Anuvaad Bhashini](https://anuvaad.bhashini.gov.in/text-to-text-translation) — 印度政府麾下資訊科技部（MeitY）主導的機器翻譯專案及翻譯工具 — 涵蓋 22 種法定語言及若干其他語言 — [Android 應用程式](https://play.google.com/store/apps/details?id=com.dibd.bhashini)
+* [Anuvaad Bhashini](https://anuvaad.bhashini.gov.in/text-to-text-translation) — 印度政府麾下資訊科技部（MeitY）主導的機器翻譯專案及翻譯工具 — 涵蓋 22 種法定語言及若干其他語言 | [Android 應用程式](https://play.google.com/store/apps/details?id=com.dibd.bhashini)
 * [Bharati Rajbhasha](https://bharati.rajbhasha.gov.in/) — 印度政府官方語言部轄下專案 — 支援 15 種印度語言與英語之間的雙向翻譯
 
 ## 其他
